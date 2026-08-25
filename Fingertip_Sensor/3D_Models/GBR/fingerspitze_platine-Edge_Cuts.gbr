@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.2*%
+%TF.CreationDate,2026-08-25T12:54:11+02:00*%
+%TF.ProjectId,fingerspitze_platine,66696e67-6572-4737-9069-747a655f706c,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.2) date 2026-08-25 12:54:11*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X159500000Y-88500000D02*
+X185500000Y-88500000D01*
+X185500000Y-101500000D01*
+X159500000Y-101500000D01*
+X159500000Y-88500000D01*
+M02*
